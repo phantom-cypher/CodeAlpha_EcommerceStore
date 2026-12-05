@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In / Register — Atelier Goods</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container">
+    <div class="auth-wrapper">
+      <div class="card">
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" id="tab-login" type="button">Sign In</button>
+          <button class="tab-btn" id="tab-register" type="button">Create Account</button>
+        </div>
+
+        <div id="auth-error" class="alert alert-error" style="display:none;"></div>
+
+        <form id="login-form" class="form-stack">
+          <div class="field">
+            <label for="login-email">Email</label>
+            <input class="input" id="login-email" type="email" required autocomplete="email" placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label for="login-password">Password</label>
+            <input class="input" id="login-password" type="password" required autocomplete="current-password" placeholder="Enter your password" />
+          </div>
+          <button class="btn btn-primary" type="submit">Sign In</button>
+        </form>
+
+        <form id="register-form" class="form-stack" style="display:none;">
+          <div class="field">
+            <label for="reg-name">Full Name</label>
+            <input class="input" id="reg-name" type="text" required minlength="2" autocomplete="name" placeholder="Alex Rivera" />
+          </div>
+          <div class="field">
+            <label for="reg-email">Email</label>
+            <input class="input" id="reg-email" type="email" required autocomplete="email" placeholder="alex@example.com" />
+          </div>
+          <div class="field">
+            <label for="reg-password">Password (min 6 characters)</label>
+            <input class="input" id="reg-password" type="password" required minlength="6" autocomplete="new-password" placeholder="Create a password" />
+          </div>
+          <button class="btn btn-accent" type="submit">Create Account</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

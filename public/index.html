@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atelier Goods — Simple E-commerce Store</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="hero-eyebrow">Curated Workspace &amp; Audio</span>
+        <h1>Thoughtful tools for focused work.</h1>
+        <p>
+          Explore hardware, desk lighting, and acoustic essentials built for clarity and longevity.
+          Complimentary shipping on orders over $100.
+        </p>
+        <a class="btn btn-accent" href="#catalog">Browse Collection</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat-card">
+          <strong>12 Curated Items</strong>
+          <span>Audio, workspace &amp; daily carry</span>
+        </div>
+        <div class="hero-stat-card">
+          <strong>Live Stock Sync</strong>
+          <span>Real-time SQLite inventory</span>
+        </div>
+        <div class="hero-stat-card">
+          <strong>Free Over $100</strong>
+          <span>Flat $8 shipping otherwise</span>
+        </div>
+        <div class="hero-stat-card">
+          <strong>Instant Checkout</strong>
+          <span>Tracked order history</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog">
+      <div class="controls-bar">
+        <div class="category-pills" id="category-pills">
+          <button class="pill active" data-category="All" type="button">All</button>
+        </div>
+        <div class="search-sort">
+          <input
+            class="input"
+            id="search-input"
+            type="search"
+            placeholder="Search products..."
+            aria-label="Search products"
+          />
+          <select class="select" id="sort-select" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="price_asc">Price: Low to High</option>
+            <option value="price_desc">Price: High to Low</option>
+            <option value="name_asc">Name: A to Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>

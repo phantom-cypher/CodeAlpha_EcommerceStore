@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details — Atelier Goods</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container">
+    <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Store</a>
+      <span>/</span>
+      <span>Product</span>
+    </nav>
+
+    <div id="product-detail-root"></div>
+
+    <section id="related-section" style="display:none;">
+      <div class="page-header" style="margin-top:0;">
+        <h2 style="font-family:var(--font-serif);margin:0;">Related Essentials</h2>
+      </div>
+      <div id="related-grid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/js/product.js"></script>
+</body>
+</html>
