@@ -67,8 +67,3 @@ CodeAlpha_EcommerceStore/
 | `POST` | `/api/orders` | Place order & decrement stock atomically | Required |
 | `GET` | `/api/orders` | List authenticated user's orders | Required |
 | `GET` | `/api/orders/:id` | Get a single order belonging to the user | Required |
----
-
-## Author & Portfolio
-
-Built by **Bright Bentum Eshun (DEV CYPHER)** — explore more projects and technical writing at **[https://phantom-cypher.github.io/](https://phantom-cypher.github.io/)**.
